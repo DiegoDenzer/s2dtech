@@ -5,7 +5,7 @@ const translations = {
         "nav-home": "Início",
         "nav-about": "Sobre nós",
         "nav-services": "Soluções",
-        "nav-team": "Equipe",
+        "nav-interactive": "Simulador",
         "nav-contact": "Contato",
         "nav-cta": "Falar com Especialista",
 
@@ -47,6 +47,22 @@ const translations = {
         "service6-title": "Consultoria & Arquitetura de TI",
         "service6-desc": "Diagnóstico técnico, modernização de sistemas legados, segurança e melhores práticas de engenharia de software.",
 
+        // Interactive Architecture Sandbox
+        "sandbox-badge": "Simulador Interativo",
+        "sandbox-title": "Monte a Solução Ideal para o Seu Negócio",
+        "sandbox-subtitle": "Interaja com nosso simulador técnico e escolha a estrutura ideal para o seu próximo projeto de software.",
+        "sandbox-select-type": "1. Escolha o Tipo de Projeto",
+        "sandbox-type-web": "SaaS & Web App",
+        "sandbox-type-mobile": "App Mobile (iOS / Android)",
+        "sandbox-type-cloud": "Cloud & Microsserviços",
+        "sandbox-type-ai": "IA & Automação",
+        "sandbox-select-scale": "2. Selecione o Nível de Escala",
+        "sandbox-scale-startup": "Startup / MVP Ágil",
+        "sandbox-scale-enterprise": "Empresarial / Corporativo",
+        "sandbox-scale-high": "Ultra Escala Global",
+        "sandbox-tech-preview": "Arquitetura Sugerida pela S2DTech",
+        "sandbox-request-arch": "Solicitar Orçamento Desta Arquitetura",
+
         // About
         "about-badge": "Sobre a S2DTech",
         "about-title": "Inovação tecnológica impulsionando o sucesso do seu negócio",
@@ -58,18 +74,6 @@ const translations = {
         "feat2-desc": "Arquitetos de software e designers apaixonados por excelência técnica e inovação contínua.",
         "feat3-title": "Tecnologia Moderna & Segura",
         "feat3-desc": "Stacks atualizadas, práticas de segurança avançadas e código preparado para crescer com seu negócio.",
-
-        // Team
-        "team-badge": "Nossos Especialistas",
-        "team-title": "Quem faz a inovação acontecer",
-        "team-subtitle": "Conheça os profissionais prontos para acelerar e estruturar o seu projeto.",
-        
-        "member1-name": "Diego Denzer",
-        "member1-role": "Arquiteto de Software",
-        "member2-name": "Tessa Portuguez Racua",
-        "member2-role": "Design & Branding",
-        "member3-name": "Wallicen Dalazuana",
-        "member3-role": "Arquiteto de Software",
 
         // Contact
         "contact-badge": "Fale Conosco",
@@ -100,7 +104,7 @@ const translations = {
         "nav-home": "Home",
         "nav-about": "About Us",
         "nav-services": "Solutions",
-        "nav-team": "Team",
+        "nav-interactive": "Simulator",
         "nav-contact": "Contact",
         "nav-cta": "Talk to an Expert",
 
@@ -142,6 +146,22 @@ const translations = {
         "service6-title": "Tech Consulting & Architecture",
         "service6-desc": "Technical audits, legacy system modernization, security, and software engineering best practices.",
 
+        // Interactive Architecture Sandbox
+        "sandbox-badge": "Interactive Simulator",
+        "sandbox-title": "Build the Ideal Solution for Your Business",
+        "sandbox-subtitle": "Interact with our technical architecture simulator and choose the ideal setup for your software project.",
+        "sandbox-select-type": "1. Select Project Type",
+        "sandbox-type-web": "SaaS & Web App",
+        "sandbox-type-mobile": "Mobile App (iOS / Android)",
+        "sandbox-type-cloud": "Cloud & Microservices",
+        "sandbox-type-ai": "AI & Automation",
+        "sandbox-select-scale": "2. Select Scale Level",
+        "sandbox-scale-startup": "Startup / Agile MVP",
+        "sandbox-scale-enterprise": "Corporate / Enterprise",
+        "sandbox-scale-high": "Global High Scale",
+        "sandbox-tech-preview": "S2DTech Suggested Architecture",
+        "sandbox-request-arch": "Request Proposal for This Architecture",
+
         // About
         "about-badge": "About S2DTech",
         "about-title": "Technological innovation driving your business success",
@@ -153,18 +173,6 @@ const translations = {
         "feat2-desc": "Software architects and designers passionate about technical excellence and continuous innovation.",
         "feat3-title": "Modern & Secure Tech",
         "feat3-desc": "Modern tech stacks, advanced security standards, and scalable codebases ready to grow with your business.",
-
-        // Team
-        "team-badge": "Our Specialists",
-        "team-title": "The Team Behind Innovation",
-        "team-subtitle": "Meet the professionals ready to accelerate and structure your tech project.",
-        
-        "member1-name": "Diego Denzer",
-        "member1-role": "Software Architect",
-        "member2-name": "Tessa Portuguez Racua",
-        "member2-role": "Design & Branding",
-        "member3-name": "Wallicen Dalazuana",
-        "member3-role": "Software Architect",
 
         // Contact
         "contact-badge": "Contact Us",
@@ -195,7 +203,7 @@ const translations = {
         "nav-home": "Inicio",
         "nav-about": "Sobre Nosotros",
         "nav-services": "Soluciones",
-        "nav-team": "Equipo",
+        "nav-interactive": "Simulador",
         "nav-contact": "Contacto",
         "nav-cta": "Hablar con un Experto",
 
@@ -237,6 +245,22 @@ const translations = {
         "service6-title": "Consultoría y Arquitectura de TI",
         "service6-desc": "Diagnóstico técnico, modernización de sistemas legados, seguridad y mejores prácticas de ingeniería.",
 
+        // Interactive Architecture Sandbox
+        "sandbox-badge": "Simulador Interactivo",
+        "sandbox-title": "Construya la Solución Ideal para su Negocio",
+        "sandbox-subtitle": "Interactúe con nuestro simulador técnico y elija la estructura ideal para su próximo proyecto de software.",
+        "sandbox-select-type": "1. Elija el Tipo de Proyecto",
+        "sandbox-type-web": "SaaS y Aplicación Web",
+        "sandbox-type-mobile": "App Móvil (iOS / Android)",
+        "sandbox-type-cloud": "Cloud y Microservicios",
+        "sandbox-type-ai": "IA y Automatización",
+        "sandbox-select-scale": "2. Seleccione el Nivel de Escala",
+        "sandbox-scale-startup": "Startup / MVP Ágil",
+        "sandbox-scale-enterprise": "Empresarial / Corporativo",
+        "sandbox-scale-high": "Ultra Escala Global",
+        "sandbox-tech-preview": "Arquitectura Sugerida por S2DTech",
+        "sandbox-request-arch": "Solicitar Presupuesto de Esta Arquitectura",
+
         // About
         "about-badge": "Sobre S2DTech",
         "about-title": "Innovación tecnológica impulsando el éxito de su negocio",
@@ -248,18 +272,6 @@ const translations = {
         "feat2-desc": "Arquitectos de software y diseñadores apasionados por la excelencia técnica y la innovación constante.",
         "feat3-title": "Tecnología Moderna y Segura",
         "feat3-desc": "Stacks actualizados, prácticas de seguridad avanzadas y código preparado para crecer con su negocio.",
-
-        // Team
-        "team-badge": "Nuestros Especialistas",
-        "team-title": "Quienes hacen posible la innovación",
-        "team-subtitle": "Conozca a los profesionales listos para acelerar y estructurar su proyecto tecnológico.",
-        
-        "member1-name": "Diego Denzer",
-        "member1-role": "Arquitecto de Software",
-        "member2-name": "Tessa Portuguez Racua",
-        "member2-role": "Diseño y Branding",
-        "member3-name": "Wallicen Dalazuana",
-        "member3-role": "Arquitecto de Software",
 
         // Contact
         "contact-badge": "Contáctenos",

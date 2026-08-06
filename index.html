@@ -28,6 +28,9 @@
 
 <body>
 
+    <!-- Global Interactive Cursor Spotlight -->
+    <div class="cursor-spotlight" id="cursorSpotlight"></div>
+
     <!-- Site Header / Navbar -->
     <header class="site-header">
         <div class="container header-container">
@@ -38,6 +41,7 @@
             <nav class="nav-menu" id="primaryNav">
                 <a href="#home" class="nav-link active" data-translate="nav-home">Início</a>
                 <a href="#servicos" class="nav-link" data-translate="nav-services">Soluções</a>
+                <a href="#simulador" class="nav-link" data-translate="nav-interactive">Simulador</a>
                 <a href="#sobre" class="nav-link" data-translate="nav-about">Sobre nós</a>
                 <a href="#contato" class="nav-link" data-translate="nav-contact">Contato</a>
             </nav>
@@ -97,8 +101,8 @@
                             <i class="fa-brands fa-whatsapp" style="font-size: 1.2rem;"></i>
                             <span data-translate="whatsapp-cta">Conversar via WhatsApp</span>
                         </a>
-                        <a href="#servicos" class="btn btn-secondary" data-translate="hero-cta-secondary">
-                            Explorar Soluções
+                        <a href="#simulador" class="btn btn-secondary" data-translate="nav-interactive">
+                            Simulador Interativo
                         </a>
                     </div>
                 </div>
@@ -214,6 +218,90 @@
             </div>
         </section>
 
+        <!-- NEW: Interactive Architecture Simulator Section -->
+        <section class="section" id="simulador">
+            <div class="container">
+                <div class="text-center">
+                    <div class="section-badge" data-translate="sandbox-badge">Simulador Interativo</div>
+                    <h2 class="section-title gradient-text" data-translate="sandbox-title">Monte a Solução Ideal para o Seu Negócio</h2>
+                    <p class="section-subtitle" data-translate="sandbox-subtitle">
+                        Interaja com nosso simulador técnico e escolha a estrutura ideal para o seu próximo projeto de software.
+                    </p>
+                </div>
+
+                <div class="sandbox-grid">
+                    <!-- Controls -->
+                    <div class="sandbox-controls-card">
+                        <div>
+                            <div class="sandbox-step-label" data-translate="sandbox-select-type">
+                                1. Escolha o Tipo de Projeto
+                            </div>
+                            <div class="sandbox-options-group">
+                                <button class="sandbox-option-btn active" data-sandbox-type="web">
+                                    <i class="fa-solid fa-globe"></i>
+                                    <span data-translate="sandbox-type-web">SaaS & Web App</span>
+                                </button>
+                                <button class="sandbox-option-btn" data-sandbox-type="mobile">
+                                    <i class="fa-solid fa-mobile"></i>
+                                    <span data-translate="sandbox-type-mobile">App Mobile</span>
+                                </button>
+                                <button class="sandbox-option-btn" data-sandbox-type="cloud">
+                                    <i class="fa-solid fa-server"></i>
+                                    <span data-translate="sandbox-type-cloud">Cloud & Microsserviços</span>
+                                </button>
+                                <button class="sandbox-option-btn" data-sandbox-type="ai">
+                                    <i class="fa-solid fa-brain"></i>
+                                    <span data-translate="sandbox-type-ai">IA & Automação</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div>
+                            <div class="sandbox-step-label" data-translate="sandbox-select-scale">
+                                2. Selecione o Nível de Escala
+                            </div>
+                            <div class="sandbox-options-group">
+                                <button class="sandbox-option-btn active" data-sandbox-scale="startup">
+                                    <i class="fa-solid fa-bolt"></i>
+                                    <span data-translate="sandbox-scale-startup">Startup / MVP Ágil</span>
+                                </button>
+                                <button class="sandbox-option-btn" data-sandbox-scale="enterprise">
+                                    <i class="fa-solid fa-building"></i>
+                                    <span data-translate="sandbox-scale-enterprise">Empresarial</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Blueprint Live Preview -->
+                    <div class="sandbox-blueprint-card">
+                        <div>
+                            <div class="blueprint-header">
+                                <div class="blueprint-title">
+                                    <div class="blueprint-status-dot"></div>
+                                    <span id="sandboxTitleDisplay">SaaS & Web App - STARTUP</span>
+                                </div>
+                                <span class="section-badge" style="margin-bottom: 0; font-size: 0.75rem;">LIVE PREVIEW</span>
+                            </div>
+
+                            <div class="tech-stack-chips" id="sandboxChips">
+                                <!-- Dynamic Tech Chips -->
+                            </div>
+
+                            <div class="blueprint-flow" id="sandboxFlow">
+                                <!-- Dynamic Flow Nodes -->
+                            </div>
+                        </div>
+
+                        <a href="https://wa.me/5541997289086" target="_blank" class="btn btn-whatsapp" id="sandboxCta" style="width: 100%;">
+                            <i class="fa-brands fa-whatsapp"></i>
+                            <span data-translate="sandbox-request-arch">Solicitar Orçamento Desta Arquitetura</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <!-- About Section -->
         <section class="section" id="sobre">
             <div class="container">
@@ -274,7 +362,6 @@
                 </div>
             </div>
         </section>
-
 
         <!-- Contact Section -->
         <section class="section" id="contato">
@@ -378,6 +465,7 @@
                     <ul class="footer-links">
                         <li><a href="#home" data-translate="nav-home">Início</a></li>
                         <li><a href="#servicos" data-translate="nav-services">Soluções</a></li>
+                        <li><a href="#simulador" data-translate="nav-interactive">Simulador</a></li>
                         <li><a href="#sobre" data-translate="nav-about">Sobre nós</a></li>
                         <li><a href="#contato" data-translate="nav-contact">Contato</a></li>
                     </ul>

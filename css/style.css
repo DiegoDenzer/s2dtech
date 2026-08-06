@@ -14,7 +14,7 @@
   --bg-dark: #0B0F17;
   --bg-surface: #131B2E;
   --bg-surface-elevated: #1A243B;
-  --bg-card: rgba(19, 27, 46, 0.7);
+  --bg-card: rgba(19, 27, 46, 0.75);
 
   --primary: #6366F1;
   --primary-hover: #4F46E5;
@@ -32,6 +32,10 @@
 
   --border-light: rgba(255, 255, 255, 0.08);
   --border-active: rgba(99, 102, 241, 0.5);
+
+  /* Mouse coordinates for spotlight */
+  --mouse-x: 50%;
+  --mouse-y: 50%;
 
   /* Utilities */
   --radius-sm: 8px;
@@ -94,6 +98,23 @@ button, input, textarea {
   max-width: var(--container-max);
   margin: 0 auto;
   padding: 0 24px;
+}
+
+/* Interactive Global Cursor Spotlight Glow */
+.cursor-spotlight {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 500px;
+  height: 500px;
+  margin-top: -250px;
+  margin-left: -250px;
+  background: radial-gradient(circle, rgba(99, 102, 241, 0.12) 0%, rgba(14, 165, 233, 0.05) 40%, rgba(0, 0, 0, 0) 70%);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9999;
+  transition: transform 0.08s ease-out;
+  mix-blend-mode: screen;
 }
 
 /* Typography Utilities */
@@ -433,12 +454,14 @@ h1, h2, h3, h4, h5, h6 {
   border-radius: var(--radius-lg);
   padding: 32px 24px;
   text-align: center;
-  transition: var(--transition-normal);
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+  position: relative;
+  overflow: hidden;
+  transform-style: preserve-3d;
 }
 
 .stat-card:hover {
   border-color: var(--border-active);
-  transform: translateY(-4px);
   box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
 }
 
@@ -457,7 +480,7 @@ h1, h2, h3, h4, h5, h6 {
   font-weight: 500;
 }
 
-/* Solutions Section */
+/* Solutions Section & Interactive Card Spotlight Effect */
 .section {
   padding: 100px 0;
   position: relative;
@@ -476,12 +499,32 @@ h1, h2, h3, h4, h5, h6 {
   backdrop-filter: blur(12px);
   border-radius: var(--radius-lg);
   padding: 36px;
-  transition: var(--transition-normal);
+  transition: transform 0.25s cubic-bezier(0.1, 1, 0.1, 1), border-color 0.3s ease, box-shadow 0.3s ease;
   position: relative;
   overflow: hidden;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+  transform-style: preserve-3d;
+}
+
+/* Interactive Cursor Spotlight Glow inside Cards */
+.service-card::after, .sandbox-card::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(600px circle at var(--mouse-x) var(--mouse-y), rgba(99, 102, 241, 0.15), transparent 40%);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  z-index: 1;
+}
+
+.service-card:hover::after, .sandbox-card:hover::after {
+  opacity: 1;
 }
 
 .service-card::before {
@@ -497,8 +540,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .service-card:hover {
-  border-color: rgba(99, 102, 241, 0.4);
-  transform: translateY(-6px);
+  border-color: rgba(99, 102, 241, 0.5);
   box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
 }
 
@@ -529,6 +571,184 @@ h1, h2, h3, h4, h5, h6 {
   color: var(--text-muted);
   font-size: 0.95rem;
   line-height: 1.6;
+}
+
+/* ==========================================================================
+   NEW: Interactive Architecture Sandbox Section
+   ========================================================================== */
+.sandbox-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  gap: 40px;
+  margin-top: 50px;
+  align-items: stretch;
+}
+
+.sandbox-controls-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-light);
+  backdrop-filter: blur(12px);
+  border-radius: var(--radius-lg);
+  padding: 36px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.sandbox-step-label {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text-white);
+  margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sandbox-options-group {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.sandbox-option-btn {
+  padding: 14px 16px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: left;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: all 0.25s ease;
+}
+
+.sandbox-option-btn i {
+  font-size: 1.1rem;
+  color: #818CF8;
+}
+
+.sandbox-option-btn:hover {
+  background: rgba(255, 255, 255, 0.07);
+  border-color: rgba(99, 102, 241, 0.3);
+  color: var(--text-white);
+  transform: translateY(-2px);
+}
+
+.sandbox-option-btn.active {
+  background: linear-gradient(135deg, rgba(99, 102, 241, 0.2), rgba(14, 165, 233, 0.15));
+  border-color: var(--primary);
+  color: var(--text-white);
+  box-shadow: 0 4px 16px rgba(99, 102, 241, 0.25);
+}
+
+.sandbox-blueprint-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-active);
+  border-radius: var(--radius-lg);
+  padding: 36px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+  position: relative;
+  overflow: hidden;
+}
+
+.sandbox-blueprint-card::before {
+  content: '';
+  position: absolute;
+  top: -100px;
+  right: -100px;
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(circle, rgba(14, 165, 233, 0.2) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.blueprint-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--border-light);
+  padding-bottom: 20px;
+  margin-bottom: 24px;
+}
+
+.blueprint-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.blueprint-status-dot {
+  width: 10px;
+  height: 10px;
+  background: var(--accent);
+  border-radius: 50%;
+  box-shadow: 0 0 10px var(--accent);
+  animation: pulseDot 2s infinite;
+}
+
+@keyframes pulseDot {
+  0% { transform: scale(0.95); opacity: 0.8; }
+  50% { transform: scale(1.2); opacity: 1; }
+  100% { transform: scale(0.95); opacity: 0.8; }
+}
+
+.tech-stack-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.tech-chip {
+  padding: 6px 14px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: var(--radius-full);
+  font-size: 0.825rem;
+  font-weight: 600;
+  color: #38BDF8;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  animation: fadeIn 0.3s ease-out;
+}
+
+.blueprint-flow {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 30px;
+}
+
+.flow-node {
+  background: rgba(11, 15, 23, 0.6);
+  border: 1px dashed var(--border-light);
+  border-radius: var(--radius-md);
+  padding: 14px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  color: var(--text-main);
+  transition: all 0.25s ease;
+}
+
+.flow-node strong {
+  color: var(--text-white);
+}
+
+.flow-node i {
+  color: #818CF8;
 }
 
 /* About Section */
@@ -564,12 +784,13 @@ h1, h2, h3, h4, h5, h6 {
   border: 1px solid var(--border-light);
   padding: 18px 24px;
   border-radius: var(--radius-md);
-  transition: var(--transition-fast);
+  transition: transform 0.2s ease, border-color 0.2s ease;
 }
 
 .feature-item:hover {
   background: rgba(255, 255, 255, 0.04);
   border-color: var(--border-active);
+  transform: translateX(6px);
 }
 
 .feature-icon {
@@ -619,91 +840,6 @@ h1, h2, h3, h4, h5, h6 {
   width: 100%;
   height: 100%;
   filter: contrast(1.05) brightness(0.9);
-}
-
-/* Team Section */
-.team-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 30px;
-  margin-top: 60px;
-}
-
-.team-card {
-  background: var(--bg-card);
-  border: 1px solid var(--border-light);
-  backdrop-filter: blur(12px);
-  border-radius: var(--radius-lg);
-  overflow: hidden;
-  transition: var(--transition-normal);
-  text-align: center;
-}
-
-.team-card:hover {
-  border-color: var(--border-active);
-  transform: translateY(-6px);
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
-}
-
-.team-img-wrapper {
-  width: 100%;
-  height: 280px;
-  overflow: hidden;
-  position: relative;
-}
-
-.team-img-wrapper img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: var(--transition-normal);
-}
-
-.team-card:hover .team-img-wrapper img {
-  transform: scale(1.05);
-}
-
-.team-info {
-  padding: 24px;
-}
-
-.team-name {
-  font-size: 1.25rem;
-  margin-bottom: 4px;
-}
-
-.team-role {
-  color: #38BDF8;
-  font-size: 0.875rem;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  margin-bottom: 16px;
-}
-
-.team-social {
-  display: flex;
-  justify-content: center;
-  gap: 12px;
-}
-
-.social-btn {
-  width: 36px;
-  height: 36px;
-  border-radius: var(--radius-full);
-  background: rgba(255, 255, 255, 0.06);
-  border: 1px solid var(--border-light);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: var(--text-muted);
-  transition: var(--transition-fast);
-}
-
-.social-btn:hover {
-  background: var(--primary);
-  color: var(--text-white);
-  border-color: var(--primary);
 }
 
 /* Contact Section */
@@ -878,8 +1014,8 @@ textarea.form-control {
 
 /* Responsive Styles */
 @media (max-width: 1024px) {
-  .services-grid, .team-grid {
-    grid-template-columns: repeat(2, 1fr);
+  .services-grid, .sandbox-grid {
+    grid-template-columns: 1fr;
   }
   .about-grid, .contact-grid {
     grid-template-columns: 1fr;
@@ -896,7 +1032,10 @@ textarea.form-control {
   .stats-container {
     grid-template-columns: 1fr;
   }
-  .services-grid, .team-grid {
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+  .sandbox-options-group {
     grid-template-columns: 1fr;
   }
   .footer-grid {
@@ -923,5 +1062,9 @@ textarea.form-control {
 
   .nav-menu.active {
     display: flex;
+  }
+  
+  .cursor-spotlight {
+    display: none;
   }
 }
