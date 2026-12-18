@@ -26,7 +26,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     // Interactive Card Spotlight & 3D Tilt
-    const interactiveCards = document.querySelectorAll('.service-card, .stat-card, .feature-item, .sandbox-controls-card, .sandbox-blueprint-card');
+    const interactiveCards = document.querySelectorAll('.service-card, .stat-card, .feature-item, .sandbox-controls-card, .sandbox-blueprint-card, .pillar-card, .article-card');
     
     interactiveCards.forEach(card => {
         card.addEventListener('mousemove', (e) => {
@@ -255,33 +255,38 @@ document.addEventListener('DOMContentLoaded', () => {
     // Initial trigger
     updateSandboxUI();
 
-    // 8. Contact Form Simulation
+    // 8. Contact Form -> Structured WhatsApp Brief Launcher
     const contactForm = document.getElementById('contactForm');
     const formFeedback = document.getElementById('formFeedback');
 
     if (contactForm && formFeedback) {
         contactForm.addEventListener('submit', (e) => {
             e.preventDefault();
-            const submitBtn = contactForm.querySelector('button[type="submit"]');
-            if (submitBtn) {
-                submitBtn.disabled = true;
-                const originalText = submitBtn.textContent;
-                submitBtn.textContent = 'Enviando...';
+            const name = (document.getElementById('contactName')?.value || '').trim();
+            const company = (document.getElementById('contactCompany')?.value || '').trim();
+            const topic = (document.getElementById('contactTopic')?.value || '').trim();
+            const message = (document.getElementById('contactMessage')?.value || '').trim();
 
-                setTimeout(() => {
-                    submitBtn.disabled = false;
-                    submitBtn.textContent = originalText;
-                    contactForm.reset();
-
-                    formFeedback.style.display = 'block';
-                    formFeedback.classList.add('active');
-
-                    setTimeout(() => {
-                        formFeedback.style.display = 'none';
-                        formFeedback.classList.remove('active');
-                    }, 6000);
-                }, 1000);
+            if (!name || !message) {
+                formFeedback.style.display = 'block';
+                formFeedback.textContent = 'Por favor, informe seu nome e descreva brevemente o projeto antes de continuar.';
+                return;
             }
+
+            const lines = [
+                'Olá S2D Tech! Vim pelo site s2dtech.com.br.',
+                `Nome: ${name}`,
+                company ? `Empresa/Projeto: ${company}` : null,
+                topic ? `Assunto: ${topic}` : null,
+                `Mensagem: ${message}`
+            ].filter(Boolean);
+
+            const waUrl = `https://wa.me/5541997289086?text=${encodeURIComponent(lines.join('\n'))}`;
+
+            formFeedback.style.display = 'block';
+            formFeedback.innerHTML = `Briefing preparado! Abrindo o WhatsApp da S2D Tech (+55 41 99728-9086). Caso não abra automaticamente, <a href="${waUrl}" target="_blank" rel="noopener noreferrer" style="color:#FFFFFF;text-decoration:underline;">clique aqui para enviar</a>.`;
+
+            window.open(waUrl, '_blank', 'noopener,noreferrer');
         });
     }
 });

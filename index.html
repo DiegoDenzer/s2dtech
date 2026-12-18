@@ -1,32 +1,86 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 
 <head>
     <meta charset="utf-8">
-    <title>S2DTech - Engenharia de Software & Soluções Tecnológicas</title>
-    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>S2D Tech — Engenharia de Software, DevOps e Produtos Digitais | Curitiba/PR</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="google-adsense-account" content="ca-pub-5317267623534774" />
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="S2DTech - Soluções em desenvolvimento de software sob medida, aplicações web, mobile, cloud, inteligência artificial e consultoria tecnológica.">
-    <meta name="keywords" content="S2DTech, desenvolvimento de software, soluções sob medida, web development, mobile apps, inteligência artificial, cloud computing, curitiba tech">
-    <meta name="author" content="S2DTech">
+    <meta name="description" content="S2D Tech em Curitiba/PR: engenharia de software sob medida, DevOps, arquitetura cloud e produtos digitais próprios como o KartGrid, plataforma de gestão e estratégia para kartismo.">
+    <meta name="keywords" content="S2D Tech, engenharia de software Curitiba, DevOps, produtos digitais, KartGrid, arquitetura cloud, desenvolvimento SaaS, Paraná">
+    <meta name="author" content="S2D Tech">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://s2dtech.com.br/">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:site_name" content="S2D Tech">
+    <meta property="og:title" content="S2D Tech — Engenharia de Software, DevOps e Produtos Digitais">
+    <meta property="og:description" content="Desenvolvemos sistemas sob medida, infraestrutura DevOps e produtos digitais próprios como o KartGrid, a partir de Curitiba/PR.">
+    <meta property="og:url" content="https://s2dtech.com.br/">
+    <meta property="og:image" content="https://s2dtech.com.br/img/about.jpg">
 
     <!-- Favicon -->
-    <link href="img/favs2d.png" rel="icon" type="image/png">
+    <link href="/img/favs2d.png" rel="icon" type="image/png">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    
+
     <!-- Icons FontAwesome & Flag Icons -->
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/flag-icon-css/3.5.0/css/flag-icon.min.css" rel="stylesheet">
 
     <!-- Stylesheet -->
-    <link href="css/style.css" rel="stylesheet">
+    <link href="/css/style.css" rel="stylesheet">
 
+    <!-- Google AdSense -->
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5317267623534774"
      crossorigin="anonymous"></script>
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://s2dtech.com.br/#organization",
+          "name": "S2D Tech",
+          "url": "https://s2dtech.com.br/",
+          "logo": "https://s2dtech.com.br/img/s2dTech_cropped.png",
+          "description": "Empresa de engenharia de software, DevOps e produtos digitais sediada em Curitiba, Paraná, criadora da plataforma KartGrid.",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Curitiba",
+            "addressRegion": "PR",
+            "addressCountry": "BR"
+          },
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+55-41-99728-9086",
+            "contactType": "customer service",
+            "areaServed": "BR",
+            "availableLanguage": ["Portuguese", "English", "Spanish"]
+          },
+          "sameAs": [
+            "https://kartgrid.s2dtech.com.br/welcome"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://s2dtech.com.br/#website",
+          "url": "https://s2dtech.com.br/",
+          "name": "S2D Tech",
+          "publisher": { "@id": "https://s2dtech.com.br/#organization" },
+          "inLanguage": "pt-BR"
+        }
+      ]
+    }
+    </script>
 </head>
 
 <body>
@@ -37,22 +91,22 @@
     <!-- Site Header / Navbar -->
     <header class="site-header">
         <div class="container header-container">
-            <a href="index.html" class="brand-logo" title="S2DTech Home">
-                <img src="img/s2dTech_cropped.png" alt="S2DTech Logo">
+            <a href="/" class="brand-logo" title="S2D Tech — Página Inicial">
+                <img src="/img/s2dTech_cropped.png" alt="Logo S2D Tech">
             </a>
 
-            <nav class="nav-menu" id="primaryNav">
-                <a href="#home" class="nav-link active" data-translate="nav-home">Início</a>
-                <a href="#servicos" class="nav-link" data-translate="nav-services">Soluções</a>
-                <a href="#simulador" class="nav-link" data-translate="nav-interactive">Simulador</a>
-                <a href="#sobre" class="nav-link" data-translate="nav-about">Sobre nós</a>
-                <a href="#contato" class="nav-link" data-translate="nav-contact">Contato</a>
+            <nav class="nav-menu" id="primaryNav" aria-label="Navegação principal">
+                <a href="/" class="nav-link active" data-translate="nav-home">Início</a>
+                <a href="/produtos" class="nav-link" data-translate="nav-products">Produtos</a>
+                <a href="/artigos" class="nav-link" data-translate="nav-articles">Artigos</a>
+                <a href="/sobre" class="nav-link" data-translate="nav-about">Sobre</a>
+                <a href="/contato" class="nav-link" data-translate="nav-contact">Contato</a>
             </nav>
 
             <div class="header-actions">
                 <!-- Language Dropdown -->
                 <div class="lang-selector">
-                    <button class="lang-btn" id="langDropdownBtn" aria-label="Select Language">
+                    <button class="lang-btn" id="langDropdownBtn" aria-label="Selecionar Idioma">
                         <i class="fa-solid fa-globe"></i>
                         <span id="currentLangLabel">PT</span>
                         <i class="fa-solid fa-chevron-down" style="font-size: 0.75rem;"></i>
@@ -70,10 +124,10 @@
                     </div>
                 </div>
 
-                <a href="#contato" class="btn btn-primary" style="padding: 9px 18px; font-size: 0.875rem;" data-translate="nav-cta">Falar com Especialista</a>
+                <a href="/contato" class="btn btn-primary" style="padding: 9px 18px; font-size: 0.875rem;" data-translate="nav-cta">Falar no WhatsApp</a>
 
                 <!-- Mobile Menu Button -->
-                <button class="mobile-toggle" id="mobileMenuToggle" aria-label="Toggle navigation">
+                <button class="mobile-toggle" id="mobileMenuToggle" aria-label="Abrir menu de navegação" aria-expanded="false">
                     <span></span>
                     <span></span>
                     <span></span>
@@ -81,7 +135,7 @@
             </div>
         </div>
     </header>
-    
+
     <!-- Main Content -->
     <main>
         <!-- Hero Section -->
@@ -90,22 +144,28 @@
             <div class="hero-glow-2"></div>
             <div class="container">
                 <div class="hero-content">
-                    <div class="section-badge" data-translate="hero-badge">
-                        <i class="fa-solid fa-sparkles"></i> Sua parceira em inovação digital
+                    <div class="section-badge">
+                        <i class="fa-solid fa-microchip"></i>
+                        <span data-translate="hero-badge">Curitiba/PR • Engenharia de Software, DevOps & Produtos Digitais</span>
                     </div>
                     <h1 class="hero-title" data-translate="hero-title">
-                        Engenharia de Software sob medida para impulsionar seu negócio
+                        Engenharia de Software, DevOps e Produtos Digitais construídos para escalar
                     </h1>
                     <p class="hero-subtitle" data-translate="hero-subtitle">
-                        Desenvolvemos qualquer solução em software com tecnologias de ponta, alta performance e arquitetura escalável.
+                        Na S2D Tech unimos arquitetura moderna, automação de infraestrutura e desenvolvimento de plataformas próprias — como o KartGrid — para transformar operações complexas em software confiável.
                     </p>
                     <div class="hero-buttons">
-                        <a href="https://wa.me/5541997289086" target="_blank" class="btn btn-whatsapp">
+                        <a href="/produtos" class="btn btn-primary">
+                            <i class="fa-solid fa-rocket"></i>
+                            <span>Conhecer o KartGrid & Produtos</span>
+                        </a>
+                        <a href="https://wa.me/5541997289086" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
                             <i class="fa-brands fa-whatsapp" style="font-size: 1.2rem;"></i>
                             <span data-translate="whatsapp-cta">Conversar via WhatsApp</span>
                         </a>
-                        <a href="#simulador" class="btn btn-secondary" data-translate="nav-interactive">
-                            Simulador Interativo
+                        <a href="/artigos" class="btn btn-secondary">
+                            <i class="fa-solid fa-book-open"></i>
+                            <span>Ler Artigos Técnicos</span>
                         </a>
                     </div>
                 </div>
@@ -113,16 +173,83 @@
                 <!-- Stats Highlights -->
                 <div class="stats-container">
                     <div class="stat-card">
-                        <div class="stat-number" data-translate="stat1-number">100%</div>
-                        <div class="stat-label" data-translate="stat1-label">Soluções Personalizadas</div>
+                        <div class="stat-number" data-translate="stat1-number">Engenharia</div>
+                        <div class="stat-label" data-translate="stat1-label">Sistemas web, APIs e SaaS multi-tenant sob medida</div>
                     </div>
                     <div class="stat-card">
-                        <div class="stat-number" data-translate="stat2-number">End-to-End</div>
-                        <div class="stat-label" data-translate="stat2-label">Do Conceito à Nuvem</div>
+                        <div class="stat-number" data-translate="stat2-number">DevOps</div>
+                        <div class="stat-label" data-translate="stat2-label">CI/CD, cloud, observabilidade e entregas contínuas</div>
                     </div>
                     <div class="stat-card">
-                        <div class="stat-number" data-translate="stat3-number">Clean Code</div>
-                        <div class="stat-label" data-translate="stat3-label">Arquitetura Escalável</div>
+                        <div class="stat-number" data-translate="stat3-number">KartGrid</div>
+                        <div class="stat-label" data-translate="stat3-label">Produto próprio em operação para pilotos e ligas de kart</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Product Editorial Section: KartGrid -->
+        <section class="section-compact" id="kartgrid">
+            <div class="container">
+                <div class="kartgrid-showcase">
+                    <div class="kartgrid-grid">
+                        <div>
+                            <div class="kartgrid-eyebrow">
+                                <i class="fa-solid fa-flag-checkered"></i> Produto Próprio S2D Tech
+                            </div>
+                            <h2 class="kartgrid-title gradient-text">
+                                KartGrid: Inteligência de Corrida, Gestão de Campeonatos e Estratégia de Enduro
+                            </h2>
+                            <p class="kartgrid-lead">
+                                O <strong>KartGrid</strong> nasceu dentro da S2D Tech em Curitiba para resolver problemas reais vividos por pilotos, equipes e organizadores de kart amador e rental: controle de etapas, regulamentos, briefings técnicos e planejamento preciso de paradas em provas de longa duração.
+                            </p>
+                            <p class="kartgrid-lead" style="margin-bottom: 24px;">
+                                Em vez de planilhas improvisadas nos boxes, a plataforma combina guias estruturados, ferramentas interativas de cálculo de stints e fluxo moderno pensado para funcionar com rapidez tanto no desktop quanto no celular à beira da pista.
+                            </p>
+
+                            <ul class="kartgrid-highlights">
+                                <li><i class="fa-solid fa-check-circle"></i><span>Planejamento de stints, trocas de piloto e janelas de box em provas de enduro</span></li>
+                                <li><i class="fa-solid fa-check-circle"></i><span>Guias editoriais práticos sobre pilotagem, traçado, lastro e regulamento</span></li>
+                                <li><i class="fa-solid fa-check-circle"></i><span>Interface responsiva otimizada para uso rápido durante treinos e corridas</span></li>
+                                <li><i class="fa-solid fa-check-circle"></i><span>Arquitetura web de baixa latência mantida continuamente pela S2D Tech</span></li>
+                            </ul>
+
+                            <div class="hero-buttons" style="justify-content: flex-start;">
+                                <a href="https://kartgrid.s2dtech.com.br/welcome" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                    <span>Acessar KartGrid</span>
+                                </a>
+                                <a href="/produtos" class="btn btn-secondary">
+                                    <span>Ver Estudo Técnico do Produto</span>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="kartgrid-links-stack">
+                            <a href="https://kartgrid.s2dtech.com.br/welcome" target="_blank" rel="noopener noreferrer" class="kartgrid-link-card">
+                                <div>
+                                    <h3><i class="fa-solid fa-compass" style="color: #818CF8;"></i> KartGrid Welcome</h3>
+                                    <p>Conheça a proposta do KartGrid, os recursos disponíveis para ligas e pilotos e comece a explorar o ecossistema.</p>
+                                </div>
+                                <i class="fa-solid fa-arrow-up-right-from-square external-arrow"></i>
+                            </a>
+
+                            <a href="https://kartgrid.s2dtech.com.br/guides" target="_blank" rel="noopener noreferrer" class="kartgrid-link-card">
+                                <div>
+                                    <h3><i class="fa-solid fa-book" style="color: #38BDF8;"></i> Guias do Piloto & Organizador</h3>
+                                    <p>Artigos e manuais práticos sobre gestão de bateria, estratégia de corrida, pontuação, bandeiras e boas práticas de pista.</p>
+                                </div>
+                                <i class="fa-solid fa-arrow-up-right-from-square external-arrow"></i>
+                            </a>
+
+                            <a href="https://kartgrid.s2dtech.com.br/tools/enduro" target="_blank" rel="noopener noreferrer" class="kartgrid-link-card">
+                                <div>
+                                    <h3><i class="fa-solid fa-stopwatch" style="color: #34D399;"></i> Ferramenta de Estratégia de Enduro</h3>
+                                    <p>Calcule stints, tempo mínimo de parada, distribuição entre pilotos e cenários de pit-stop antes da largada.</p>
+                                </div>
+                                <i class="fa-solid fa-arrow-up-right-from-square external-arrow"></i>
+                            </a>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -132,10 +259,10 @@
         <section class="section" id="servicos">
             <div class="container">
                 <div class="text-center">
-                    <div class="section-badge" data-translate="services-badge">Nossas Soluções</div>
-                    <h2 class="section-title gradient-text" data-translate="services-title">Desenvolvemos Qualquer Solução em Software</h2>
+                    <div class="section-badge" data-translate="services-badge">Nossas Especialidades</div>
+                    <h2 class="section-title gradient-text" data-translate="services-title">Engenharia de Software e DevOps de Ponta a Ponta</h2>
                     <p class="section-subtitle" data-translate="services-subtitle">
-                        Transformamos desafios complexos em produtos digitais inovadores, robustos e altamente eficientes.
+                        Projetamos, construímos e operamos sistemas digitais com rigor técnico, automação de entregas e foco em manutenibilidade de longo prazo.
                     </p>
                 </div>
 
@@ -146,9 +273,9 @@
                             <div class="service-icon">
                                 <i class="fa-solid fa-code"></i>
                             </div>
-                            <h3 class="service-title" data-translate="service1-title">Desenvolvimento Web & Plataformas</h3>
+                            <h3 class="service-title" data-translate="service1-title">Engenharia Web & Plataformas SaaS</h3>
                             <p class="service-desc" data-translate="service1-desc">
-                                Sistemas web de alta performance, portais empresariais, plataformas SaaS e dashboards inteligentes sob medida.
+                                Aplicações web rápidas, painéis operacionais, plataformas multi-tenant e produtos digitais construídos com TypeScript, React/Next.js, Node.js e bancos relacionais sólidos.
                             </p>
                         </div>
                     </div>
@@ -157,11 +284,11 @@
                     <div class="service-card">
                         <div>
                             <div class="service-icon">
-                                <i class="fa-solid fa-mobile-screen-button"></i>
+                                <i class="fa-solid fa-infinity"></i>
                             </div>
-                            <h3 class="service-title" data-translate="service2-title">Aplicativos Mobile (iOS & Android)</h3>
-                            <p class="service-desc" data-translate="service2-desc">
-                                Aplicativos nativos e multiplataforma rápidos, responsivos e focados em excelente experiência do usuário.
+                            <h3 class="service-title">DevOps, CI/CD & Infraestrutura Cloud</h3>
+                            <p class="service-desc">
+                                Pipelines automatizados de build e deploy, containerização com Docker, infraestrutura como código, monitoramento, alertas e ambientes de preview confiáveis na nuvem.
                             </p>
                         </div>
                     </div>
@@ -172,9 +299,9 @@
                             <div class="service-icon">
                                 <i class="fa-solid fa-cloud-arrow-up"></i>
                             </div>
-                            <h3 class="service-title" data-translate="service3-title">Arquitetura Cloud & APIs</h3>
+                            <h3 class="service-title" data-translate="service3-title">APIs, Integrações & Microsserviços</h3>
                             <p class="service-desc" data-translate="service3-desc">
-                                Infraestrutura escalável na nuvem, microsserviços, integração de sistemas complexos e APIs de alta disponibilidade.
+                                Integração de ERPs, gateways de pagamento, mensageria assíncrona e APIs resilientes com contratos bem documentados, versionamento e controle de taxa.
                             </p>
                         </div>
                     </div>
@@ -183,11 +310,11 @@
                     <div class="service-card">
                         <div>
                             <div class="service-icon">
-                                <i class="fa-solid fa-robot"></i>
+                                <i class="fa-solid fa-mobile-screen-button"></i>
                             </div>
-                            <h3 class="service-title" data-translate="service4-title">Inteligência Artificial & Automação</h3>
-                            <p class="service-desc" data-translate="service4-desc">
-                                Automação de processos, inteligência de dados, integração de LLMs e algoritmos sob medida para o seu fluxo.
+                            <h3 class="service-title" data-translate="service2-title">Experiências Mobile & PWA</h3>
+                            <p class="service-desc" data-translate="service2-desc">
+                                Aplicações pensadas para uso em campo e dispositivos móveis, com carregamento ágil, layout responsivo e persistência local quando a conectividade oscila.
                             </p>
                         </div>
                     </div>
@@ -196,11 +323,11 @@
                     <div class="service-card">
                         <div>
                             <div class="service-icon">
-                                <i class="fa-solid fa-pen-nib"></i>
+                                <i class="fa-solid fa-robot"></i>
                             </div>
-                            <h3 class="service-title" data-translate="service5-title">UX/UI Design & Branding</h3>
-                            <p class="service-desc" data-translate="service5-desc">
-                                Interfaces modernas, prototipagem de alta fidelidade e identidade visual marcante para posicionar seu produto.
+                            <h3 class="service-title" data-translate="service4-title">Automação & Inteligência de Dados</h3>
+                            <p class="service-desc" data-translate="service4-desc">
+                                Eliminação de rotinas manuais repetitivas, pipelines de dados, painéis analíticos e integração responsável de modelos de IA em fluxos de negócio reais.
                             </p>
                         </div>
                     </div>
@@ -209,11 +336,11 @@
                     <div class="service-card">
                         <div>
                             <div class="service-icon">
-                                <i class="fa-solid fa-layer-group"></i>
+                                <i class="fa-solid fa-shield-halved"></i>
                             </div>
-                            <h3 class="service-title" data-translate="service6-title">Consultoria & Arquitetura de TI</h3>
+                            <h3 class="service-title" data-translate="service6-title">Consultoria Técnica & Modernização</h3>
                             <p class="service-desc" data-translate="service6-desc">
-                                Diagnóstico técnico, modernização de sistemas legados, segurança e melhores práticas de engenharia de software.
+                                Auditoria de performance, Core Web Vitals, revisão arquitetural, segurança de dados (LGPD) e refatoração gradual de sistemas legados sem interromper a operação.
                             </p>
                         </div>
                     </div>
@@ -221,14 +348,14 @@
             </div>
         </section>
 
-        <!-- NEW: Interactive Architecture Simulator Section -->
+        <!-- Interactive Architecture Simulator Section -->
         <section class="section" id="simulador">
             <div class="container">
                 <div class="text-center">
                     <div class="section-badge" data-translate="sandbox-badge">Simulador Interativo</div>
-                    <h2 class="section-title gradient-text" data-translate="sandbox-title">Monte a Solução Ideal para o Seu Negócio</h2>
+                    <h2 class="section-title gradient-text" data-translate="sandbox-title">Explore uma Arquitetura de Referência para o Seu Projeto</h2>
                     <p class="section-subtitle" data-translate="sandbox-subtitle">
-                        Interaja com nosso simulador técnico e escolha a estrutura ideal para o seu próximo projeto de software.
+                        Selecione o perfil da solução e o estágio de escala para visualizar uma proposta inicial de stack, camadas e fluxo técnico utilizada pela S2D Tech.
                     </p>
                 </div>
 
@@ -284,7 +411,7 @@
                                     <div class="blueprint-status-dot"></div>
                                     <span id="sandboxTitleDisplay">SaaS & Web App - STARTUP</span>
                                 </div>
-                                <span class="section-badge" style="margin-bottom: 0; font-size: 0.75rem;">LIVE PREVIEW</span>
+                                <span class="section-badge" style="margin-bottom: 0; font-size: 0.75rem;">REFERÊNCIA TÉCNICA</span>
                             </div>
 
                             <div class="tech-stack-chips" id="sandboxChips">
@@ -296,11 +423,117 @@
                             </div>
                         </div>
 
-                        <a href="https://wa.me/5541997289086" target="_blank" class="btn btn-whatsapp" id="sandboxCta" style="width: 100%;">
+                        <a href="https://wa.me/5541997289086" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" id="sandboxCta" style="width: 100%;">
                             <i class="fa-brands fa-whatsapp"></i>
-                            <span data-translate="sandbox-request-arch">Solicitar Orçamento Desta Arquitetura</span>
+                            <span data-translate="sandbox-request-arch">Conversar Sobre Esta Arquitetura</span>
                         </a>
                     </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Articles Editorial Preview -->
+        <section class="section" id="artigos">
+            <div class="container">
+                <div class="text-center">
+                    <div class="section-badge">Publicações & Engenharia</div>
+                    <h2 class="section-title gradient-text">Artigos Técnicos da S2D Tech</h2>
+                    <p class="section-subtitle">
+                        Compartilhamos decisões reais de arquitetura, práticas de DevOps, performance web e lições aprendidas no desenvolvimento de produtos como o KartGrid.
+                    </p>
+                </div>
+
+                <div class="articles-grid">
+                    <article class="article-card">
+                        <div>
+                            <div class="article-card-meta">
+                                <span class="article-category">Produto & Arquitetura</span>
+                                <span><i class="fa-regular fa-clock"></i> 8 min de leitura</span>
+                            </div>
+                            <h3 class="article-card-title">
+                                <a href="/artigos/arquitetura-tempo-real-kartgrid">Arquitetura de Ferramentas de Estratégia e Cronometragem em Tempo Real: Lições do KartGrid</a>
+                            </h3>
+                            <p class="article-card-excerpt">
+                                Como modelamos janelas de pit-stop, divisão de stints em provas de enduro, resiliência em conexões móveis de kartódromo e interface sem fricção.
+                            </p>
+                        </div>
+                        <div class="article-card-footer">
+                            <span style="color: var(--text-subtle);">Engenharia S2D Tech</span>
+                            <a href="/artigos/arquitetura-tempo-real-kartgrid" class="read-more-link">
+                                Ler artigo <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="article-card">
+                        <div>
+                            <div class="article-card-meta">
+                                <span class="article-category">DevOps & CI/CD</span>
+                                <span><i class="fa-regular fa-clock"></i> 7 min de leitura</span>
+                            </div>
+                            <h3 class="article-card-title">
+                                <a href="/artigos/devops-cicd-equipes-enxutas">DevOps Pragmático e CI/CD para Equipes Enxutas: Do Commit à Produção Sem Atrito</a>
+                            </h3>
+                            <p class="article-card-excerpt">
+                                Um guia objetivo de esteiras automatizadas, ambientes de preview, rollback seguro e observabilidade essencial sem burocracia excessiva.
+                            </p>
+                        </div>
+                        <div class="article-card-footer">
+                            <span style="color: var(--text-subtle);">Engenharia S2D Tech</span>
+                            <a href="/artigos/devops-cicd-equipes-enxutas" class="read-more-link">
+                                Ler artigo <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="article-card">
+                        <div>
+                            <div class="article-card-meta">
+                                <span class="article-category">Performance & SEO</span>
+                                <span><i class="fa-regular fa-clock"></i> 7 min de leitura</span>
+                            </div>
+                            <h3 class="article-card-title">
+                                <a href="/artigos/seo-tecnico-core-web-vitals">Performance Web, Core Web Vitals e SEO Técnico na Prática</a>
+                            </h3>
+                            <p class="article-card-excerpt">
+                                Como otimizar LCP, CLS e INP, estruturar URLs limpas, dados estruturados JSON-LD, sitemap.xml e cabeçalhos HTTP em aplicações modernas.
+                            </p>
+                        </div>
+                        <div class="article-card-footer">
+                            <span style="color: var(--text-subtle);">Engenharia S2D Tech</span>
+                            <a href="/artigos/seo-tecnico-core-web-vitals" class="read-more-link">
+                                Ler artigo <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="article-card">
+                        <div>
+                            <div class="article-card-meta">
+                                <span class="article-category">Backend & Dados</span>
+                                <span><i class="fa-regular fa-clock"></i> 8 min de leitura</span>
+                            </div>
+                            <h3 class="article-card-title">
+                                <a href="/artigos/arquitetura-saas-multitenant-postgresql">Arquitetura SaaS Multi-Tenant com PostgreSQL: Isolamento, RLS e Escalabilidade</a>
+                            </h3>
+                            <p class="article-card-excerpt">
+                                Trade-offs entre schema compartilhado, Row-Level Security (RLS), indexação composta e boas práticas de governança e conformidade LGPD.
+                            </p>
+                        </div>
+                        <div class="article-card-footer">
+                            <span style="color: var(--text-subtle);">Engenharia S2D Tech</span>
+                            <a href="/artigos/arquitetura-saas-multitenant-postgresql" class="read-more-link">
+                                Ler artigo <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="text-center" style="margin-top: 38px;">
+                    <a href="/artigos" class="btn btn-secondary">
+                        <span>Ver Todos os Artigos Técnicos</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
                 </div>
             </div>
         </section>
@@ -310,12 +543,12 @@
             <div class="container">
                 <div class="about-grid">
                     <div class="about-text">
-                        <div class="section-badge" data-translate="about-badge">Sobre a S2DTech</div>
+                        <div class="section-badge" data-translate="about-badge">Sobre a S2D Tech</div>
                         <h2 class="section-title gradient-text" data-translate="about-title">
-                            Inovação tecnológica impulsionando o sucesso do seu negócio
+                            Engenharia feita em Curitiba com padrão de produção global
                         </h2>
                         <p class="about-desc" data-translate="about-description">
-                            A S2DTech é uma empresa de engenharia de software dedicada a transformar conceitos em produtos digitais de alto impacto. Unimos visão estratégica, código limpo e arquiteturas modernas para entregar sistemas sob medida que aceleram o crescimento e a eficiência das empresas.
+                            A S2D Tech é uma casa de engenharia de software e produtos digitais sediada em Curitiba, Paraná. Atuamos no desenvolvimento de sistemas sob medida, estruturação de práticas DevOps e criação de produtos próprios como o KartGrid — sempre com foco em código limpo, operação estável e valor real para quem usa o software no dia a dia.
                         </p>
 
                         <div class="features-list">
@@ -324,42 +557,49 @@
                                     <i class="fa-solid fa-check"></i>
                                 </div>
                                 <div>
-                                    <h4 class="feature-title" data-translate="feat1-title">Soluções Sob Medida</h4>
+                                    <h3 class="feature-title" data-translate="feat1-title">Arquitetura Pragmática</h3>
                                     <p class="feature-desc" data-translate="feat1-desc">
-                                        Cada software é desenhado especificamente para atender aos seus objetivos de negócio com precisão.
+                                        Escolhemos tecnologias maduras e proporcionais ao problema de negócio, evitando complexidade desnecessária.
                                     </p>
                                 </div>
                             </div>
 
                             <div class="feature-item">
                                 <div class="feature-icon">
-                                    <i class="fa-solid fa-users"></i>
+                                    <i class="fa-solid fa-code-branch"></i>
                                 </div>
                                 <div>
-                                    <h4 class="feature-title" data-translate="feat2-title">Equipe de Alta Performance</h4>
+                                    <h3 class="feature-title" data-translate="feat2-title">Cultura DevOps & Qualidade</h3>
                                     <p class="feature-desc" data-translate="feat2-desc">
-                                        Arquitetos de software e designers apaixonados por excelência técnica e inovação contínua.
+                                        Automação de builds, revisões técnicas, monitoramento e deploys previsíveis desde a primeira versão.
                                     </p>
                                 </div>
                             </div>
 
                             <div class="feature-item">
                                 <div class="feature-icon">
-                                    <i class="fa-solid fa-shield-halved"></i>
+                                    <i class="fa-solid fa-layer-group"></i>
                                 </div>
                                 <div>
-                                    <h4 class="feature-title" data-translate="feat3-title">Tecnologia Moderna & Segura</h4>
+                                    <h3 class="feature-title" data-translate="feat3-title">Visão de Produto Digital</h3>
                                     <p class="feature-desc" data-translate="feat3-desc">
-                                        Stacks atualizadas, práticas de segurança avançadas e código preparado para crescer com seu negócio.
+                                        Como criadores do KartGrid, entendemos não apenas o código, mas a jornada do usuário, SEO, performance e evolução contínua.
                                     </p>
                                 </div>
                             </div>
+                        </div>
+
+                        <div style="margin-top: 28px;">
+                            <a href="/sobre" class="btn btn-secondary">
+                                <span>Conhecer Nossa História e Metodologia</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
                         </div>
                     </div>
 
                     <div class="about-visual">
                         <div class="visual-card-bg">
-                            <img src="img/about.jpg" alt="S2DTech Workspace">
+                            <img src="/img/about.jpg" alt="Ambiente de engenharia de software da S2D Tech em Curitiba">
                         </div>
                     </div>
                 </div>
@@ -371,9 +611,9 @@
             <div class="container">
                 <div class="text-center">
                     <div class="section-badge" data-translate="contact-badge">Fale Conosco</div>
-                    <h2 class="section-title gradient-text" data-translate="contact-title">Pronto para tirar sua ideia do papel?</h2>
+                    <h2 class="section-title gradient-text" data-translate="contact-title">Vamos Conversar Sobre o Seu Próximo Projeto</h2>
                     <p class="section-subtitle" data-translate="contact-subtitle">
-                        Entre em contato com nossos especialistas e receba um atendimento personalizado para o seu projeto.
+                        Atendemos empresas, startups e organizadores de projetos digitais em Curitiba, em todo o Brasil e no exterior.
                     </p>
                 </div>
 
@@ -382,12 +622,12 @@
                     <div class="contact-info-card">
                         <div>
                             <h3 style="font-size: 1.5rem; margin-bottom: 8px;" data-translate="contact-direct-title">Canais de Atendimento</h3>
-                            <p style="color: var(--text-muted); font-size: 0.9rem;" data-translate="contact-response-time">Resposta em até 24 horas úteis</p>
+                            <p style="color: var(--text-muted); font-size: 0.92rem;" data-translate="contact-response-time">Atendimento direto com o time técnico — resposta em até 1 dia útil.</p>
 
                             <div class="contact-direct-list">
                                 <div class="contact-item">
                                     <div class="contact-item-icon">
-                                        <i class="fa-solid fa-phone"></i>
+                                        <i class="fa-brands fa-whatsapp"></i>
                                     </div>
                                     <div>
                                         <span class="contact-item-label" data-translate="contact-phone-label">Telefone / WhatsApp</span>
@@ -400,18 +640,60 @@
                                         <i class="fa-solid fa-location-dot"></i>
                                     </div>
                                     <div>
-                                        <span class="contact-item-label" data-translate="contact-location-label">Localização</span>
+                                        <span class="contact-item-label" data-translate="contact-location-label">Base de Operação</span>
                                         <div class="contact-item-val" data-translate="contact-location-val">Curitiba, Paraná, Brasil</div>
+                                    </div>
+                                </div>
+
+                                <div class="contact-item">
+                                    <div class="contact-item-icon">
+                                        <i class="fa-solid fa-clock"></i>
+                                    </div>
+                                    <div>
+                                        <span class="contact-item-label">Horário Comercial</span>
+                                        <div class="contact-item-val">Segunda a Sexta, 09h às 18h (BRT)</div>
                                     </div>
                                 </div>
                             </div>
                         </div>
 
-                        <a href="https://wa.me/5541997289086" target="_blank" class="btn btn-whatsapp" style="width: 100%;">
+                        <a href="https://wa.me/5541997289086" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" style="width: 100%;">
                             <i class="fa-brands fa-whatsapp" style="font-size: 1.25rem;"></i>
                             <span data-translate="whatsapp-cta">Conversar via WhatsApp</span>
                         </a>
-                    </div>                
+                    </div>
+
+                    <!-- Engagement Overview Card -->
+                    <div class="contact-info-card">
+                        <div>
+                            <h3 style="font-size: 1.5rem; margin-bottom: 12px;">Como Iniciamos um Projeto</h3>
+                            <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 24px;">
+                                Seja para construir um novo sistema web, organizar pipelines DevOps ou conversar sobre parcerias e suporte no KartGrid, nosso processo começa com um diagnóstico técnico objetivo.
+                            </p>
+
+                            <div class="features-list" style="gap: 14px; margin-bottom: 28px;">
+                                <div class="feature-item" style="padding: 14px 18px;">
+                                    <div class="feature-icon"><i class="fa-solid fa-comments"></i></div>
+                                    <div>
+                                        <h4 class="feature-title">1. Conversa de Alinhamento</h4>
+                                        <p class="feature-desc">Entendimento de objetivos, prazo, integrações e restrições operacionais.</p>
+                                    </div>
+                                </div>
+                                <div class="feature-item" style="padding: 14px 18px;">
+                                    <div class="feature-icon"><i class="fa-solid fa-diagram-project"></i></div>
+                                    <div>
+                                        <h4 class="feature-title">2. Proposta de Arquitetura & Escopo</h4>
+                                        <p class="feature-desc">Definição transparente de entregas, stack, cronograma e modelo de operação.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <a href="/contato" class="btn btn-primary" style="width: 100%;">
+                            <span>Ir para Página Completa de Contato & Briefing</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
                 </div>
             </div>
         </section>
@@ -422,44 +704,59 @@
         <div class="container">
             <div class="footer-grid">
                 <div class="footer-brand">
-                    <a href="index.html" class="brand-logo">
-                        <img src="img/s2dTech_cropped.png" alt="S2DTech Logo">
+                    <a href="/" class="brand-logo">
+                        <img src="/img/s2dTech_cropped.png" alt="Logo S2D Tech">
                     </a>
                     <p data-translate="footer-tagline">
-                        Engenharia de Software & Soluções Tecnológicas Inovadoras para a sua empresa.
+                        Engenharia de software sob medida, DevOps e produtos digitais desenvolvidos em Curitiba/PR.
                     </p>
                 </div>
 
                 <div>
-                    <h4 class="footer-heading" data-translate="footer-quicklinks">Links Rápidos</h4>
+                    <h4 class="footer-heading" data-translate="footer-quicklinks">Institucional</h4>
                     <ul class="footer-links">
-                        <li><a href="#home" data-translate="nav-home">Início</a></li>
-                        <li><a href="#servicos" data-translate="nav-services">Soluções</a></li>
-                        <li><a href="#simulador" data-translate="nav-interactive">Simulador</a></li>
-                        <li><a href="#sobre" data-translate="nav-about">Sobre nós</a></li>
-                        <li><a href="#contato" data-translate="nav-contact">Contato</a></li>
-                        <li><a href="https://kartgrid.s2dtech.com.br" target="_blank" rel="noopener noreferrer">KartGrid</a></li>
+                        <li><a href="/" data-translate="nav-home">Início</a></li>
+                        <li><a href="/sobre" data-translate="nav-about">Sobre a S2D Tech</a></li>
+                        <li><a href="/produtos" data-translate="nav-products">Produtos & Projetos</a></li>
+                        <li><a href="/artigos" data-translate="nav-articles">Artigos Técnicos</a></li>
+                        <li><a href="/contato" data-translate="nav-contact">Contato</a></li>
                     </ul>
                 </div>
 
                 <div>
-                    <h4 class="footer-heading" data-translate="contact-badge">Fale Conosco</h4>
+                    <h4 class="footer-heading">Ecossistema KartGrid</h4>
                     <ul class="footer-links">
-                        <li>+55 41 99728-9086</li>
+                        <li><a href="https://kartgrid.s2dtech.com.br/welcome" target="_blank" rel="noopener noreferrer">KartGrid — Apresentação</a></li>
+                        <li><a href="https://kartgrid.s2dtech.com.br/guides" target="_blank" rel="noopener noreferrer">Guias & Manuais de Kart</a></li>
+                        <li><a href="https://kartgrid.s2dtech.com.br/tools/enduro" target="_blank" rel="noopener noreferrer">Ferramenta de Enduro</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer-heading" data-translate="contact-badge">Atendimento & Legal</h4>
+                    <ul class="footer-links">
+                        <li><a href="https://wa.me/5541997289086" target="_blank" rel="noopener noreferrer">WhatsApp: +55 41 99728-9086</a></li>
                         <li>Curitiba, Paraná, Brasil</li>
+                        <li><a href="/privacidade">Política de Privacidade</a></li>
+                        <li><a href="/termos">Termos de Uso</a></li>
                     </ul>
                 </div>
             </div>
 
             <div class="footer-bottom">
-                <p>&copy; 2026 S2DTech. <span data-translate="footer-rights">Todos os direitos reservados.</span></p>
+                <p>&copy; 2026 S2D Tech. <span data-translate="footer-rights">Todos os direitos reservados.</span></p>
+                <div class="footer-bottom-links">
+                    <a href="/privacidade">Política de Privacidade</a>
+                    <a href="/termos">Termos de Uso</a>
+                    <a href="/sitemap.xml">Sitemap</a>
+                </div>
             </div>
         </div>
     </footer>
 
     <!-- JavaScript Files -->
-    <script src="js/translations.js"></script>
-    <script src="js/main.js"></script>
+    <script src="/js/translations.js"></script>
+    <script src="/js/main.js"></script>
 </body>
 
 </html>

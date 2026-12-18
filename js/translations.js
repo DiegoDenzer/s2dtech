@@ -3,11 +3,13 @@ const translations = {
     "pt-br": {
         // Navigation
         "nav-home": "Início",
-        "nav-about": "Sobre nós",
+        "nav-products": "Produtos",
+        "nav-articles": "Artigos",
+        "nav-about": "Sobre",
         "nav-services": "Soluções",
         "nav-interactive": "Simulador",
         "nav-contact": "Contato",
-        "nav-cta": "Falar com Especialista",
+        "nav-cta": "Falar no WhatsApp",
 
         // Hero
         "hero-badge": "Sua parceira em inovação digital",
@@ -96,17 +98,19 @@ const translations = {
         // Footer
         "footer-tagline": "Engenharia de Software & Soluções Tecnológicas Inovadoras para a sua empresa.",
         "footer-quicklinks": "Links Rápidos",
-        "footer-rights": "S2DTech. Todos os direitos reservados."
+        "footer-rights": "Todos os direitos reservados."
     },
 
     "en": {
         // Navigation
         "nav-home": "Home",
-        "nav-about": "About Us",
+        "nav-products": "Products",
+        "nav-articles": "Articles",
+        "nav-about": "About",
         "nav-services": "Solutions",
         "nav-interactive": "Simulator",
         "nav-contact": "Contact",
-        "nav-cta": "Talk to an Expert",
+        "nav-cta": "WhatsApp Us",
 
         // Hero
         "hero-badge": "Your partner in digital innovation",
@@ -195,17 +199,19 @@ const translations = {
         // Footer
         "footer-tagline": "Software Engineering & Innovative Tech Solutions for your business.",
         "footer-quicklinks": "Quick Links",
-        "footer-rights": "S2DTech. All Rights Reserved."
+        "footer-rights": "All Rights Reserved."
     },
 
     "es": {
         // Navigation
         "nav-home": "Inicio",
-        "nav-about": "Sobre Nosotros",
+        "nav-products": "Productos",
+        "nav-articles": "Artículos",
+        "nav-about": "Nosotros",
         "nav-services": "Soluciones",
         "nav-interactive": "Simulador",
         "nav-contact": "Contacto",
-        "nav-cta": "Hablar con un Experto",
+        "nav-cta": "Hablar por WhatsApp",
 
         // Hero
         "hero-badge": "Su socio en innovación digital",
@@ -294,7 +300,7 @@ const translations = {
         // Footer
         "footer-tagline": "Ingeniería de Software y Soluciones Tecnológicas Innovadoras para su empresa.",
         "footer-quicklinks": "Enlaces Rápidos",
-        "footer-rights": "S2DTech. Todos los derechos reservados."
+        "footer-rights": "Todos los derechos reservados."
     }
 };
 

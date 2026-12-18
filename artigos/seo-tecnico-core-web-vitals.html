@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8">
+    <title>Performance Web, Core Web Vitals e SEO Técnico na Prática | S2D Tech</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="google-adsense-account" content="ca-pub-5317267623534774" />
+
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Guia técnico completo sobre Core Web Vitals (LCP, INP e CLS), URLs limpas, canonicals, JSON-LD, robots.txt, sitemap.xml e cabeçalhos HTTP de cache em sites modernos.">
+    <meta name="author" content="S2D Tech">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://s2dtech.com.br/artigos/seo-tecnico-core-web-vitals">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:site_name" content="S2D Tech">
+    <meta property="og:title" content="Performance Web, Core Web Vitals e SEO Técnico na Prática">
+    <meta property="og:description" content="Checklist prático de engenharia para velocidade real de carregamento e indexação saudável em mecanismos de busca.">
+    <meta property="og:url" content="https://s2dtech.com.br/artigos/seo-tecnico-core-web-vitals">
+    <meta property="og:image" content="https://s2dtech.com.br/img/about.jpg">
+
+    <!-- Favicon & Fonts -->
+    <link href="/img/favs2d.png" rel="icon" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="/css/style.css" rel="stylesheet">
+
+    <!-- Google AdSense -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5317267623534774"
+     crossorigin="anonymous"></script>
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      "headline": "Performance Web, Core Web Vitals e SEO Técnico na Prática",
+      "description": "Como diagnosticar e otimizar LCP, INP, CLS, URLs canônicas, dados estruturados JSON-LD, sitemap.xml e cache HTTP em sites modernos.",
+      "datePublished": "2026-12-05",
+      "dateModified": "2026-12-18",
+      "inLanguage": "pt-BR",
+      "author": {
+        "@type": "Organization",
+        "name": "S2D Tech",
+        "url": "https://s2dtech.com.br/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "S2D Tech",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://s2dtech.com.br/img/s2dTech_cropped.png"
+        }
+      },
+      "mainEntityOfPage": "https://s2dtech.com.br/artigos/seo-tecnico-core-web-vitals"
+    }
+    </script>
+</head>
+
+<body>
+    <div class="cursor-spotlight" id="cursorSpotlight"></div>
+
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container header-container">
+            <a href="/" class="brand-logo" title="S2D Tech — Página Inicial">
+                <img src="/img/s2dTech_cropped.png" alt="Logo S2D Tech">
+            </a>
+
+            <nav class="nav-menu" id="primaryNav" aria-label="Navegação principal">
+                <a href="/" class="nav-link">Início</a>
+                <a href="/produtos" class="nav-link">Produtos</a>
+                <a href="/artigos" class="nav-link active">Artigos</a>
+                <a href="/sobre" class="nav-link">Sobre</a>
+                <a href="/contato" class="nav-link">Contato</a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="/contato" class="btn btn-primary" style="padding: 9px 18px; font-size: 0.875rem;">Falar no WhatsApp</a>
+                <button class="mobile-toggle" id="mobileMenuToggle" aria-label="Abrir menu de navegação" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="hero-glow-1"></div>
+            <div class="container">
+                <nav class="breadcrumb" aria-label="Breadcrumb">
+                    <a href="/">Início</a>
+                    <span class="breadcrumb-sep">/</span>
+                    <a href="/artigos">Artigos</a>
+                    <span class="breadcrumb-sep">/</span>
+                    <span>Performance & SEO Técnico</span>
+                </nav>
+                <div class="article-card-meta" style="margin-bottom: 16px;">
+                    <span class="article-category">Performance & SEO</span>
+                    <span><i class="fa-regular fa-clock"></i> 7 min de leitura</span>
+                    <span><i class="fa-regular fa-calendar"></i> Atualizado em dezembro de 2026</span>
+                </div>
+                <h1 class="page-title gradient-text">Performance Web, Core Web Vitals e SEO Técnico na Prática</h1>
+                <p class="page-lead">
+                    Um site bonito mas lento ou mal indexável desperdiça tráfego orgânico e frustra visitantes no celular. Reunimos aqui os fundamentos de engenharia que realmente movem a agulha em velocidade, rastreamento e qualidade editorial.
+                </p>
+            </div>
+        </section>
+
+        <section class="section-compact">
+            <div class="container">
+                <div class="article-layout">
+                    <article class="article-prose">
+                        <h2 id="core-web-vitals">1. Entendendo os três pilares dos Core Web Vitals</h2>
+                        <p>
+                            Os Core Web Vitals medem a experiência real percebida pelo visitante durante o carregamento e a interação com uma página. Em vez de olhar apenas para um evento abstrato como <code>DOMContentLoaded</code>, engenheiros de frontend devem acompanhar três métricas complementares:
+                        </p>
+
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Métrica</th>
+                                    <th>O que avalia</th>
+                                    <th>Meta saudável</th>
+                                    <th>Causas mais frequentes de regressão</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>LCP</strong> (Largest Contentful Paint)</td>
+                                    <td>Tempo até o maior bloco visível (título hero ou imagem principal) renderizar</td>
+                                    <td>&le; 2,5 s</td>
+                                    <td>Imagens sem compressão, fontes bloqueando renderização, TTFB alto</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>INP</strong> (Interaction to Next Paint)</td>
+                                    <td>Responsividade visual após cliques, toques ou digitação</td>
+                                    <td>&le; 200 ms</td>
+                                    <td>Tarefas JavaScript longas na thread principal, excesso de listeners</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>CLS</strong> (Cumulative Layout Shift)</td>
+                                    <td>Estabilidade visual (quanto os elementos "saltam" na tela)</td>
+                                    <td>&le; 0,1</td>
+                                    <td>Imagens ou blocos dinâmicos sem <code>width/height</code> ou <code>aspect-ratio</code></td>
+                                </tr>
+                            </tbody>
+                        </table>
+
+                        <h2 id="arquitetura-urls">2. Arquitetura de URLs limpas, canônicas e rastreamento</h2>
+                        <p>
+                            Muitos sites estáticos ou SPAs falham silenciosamente no SEO técnico por gerar múltiplas versões da mesma página: <code>/sobre</code>, <code>/sobre.html</code>, <code>/sobre/</code> e parâmetros de query sem canonical. Isso dilui sinais de autoridade e confunde rastreadores.
+                        </p>
+                        <p>
+                            Na Vercel e em CDNs modernas, normalizar <code>cleanUrls: true</code> junto com <code>trailingSlash: false</code> garante redirecionamento permanente 308 para uma única URL limpa por página. Em paralelo, cada documento HTML deve declarar explicitamente sua tag <code>&lt;link rel="canonical"&gt;</code> apontando para a URL absoluta com HTTPS:
+                        </p>
+
+<pre><code>&lt;link rel="canonical" href="https://s2dtech.com.br/artigos/seo-tecnico-core-web-vitals"&gt;</code></pre>
+
+                        <h2 id="robots-sitemap">3. robots.txt e sitemap.xml trabalhando juntos</h2>
+                        <p>
+                            O arquivo <code>robots.txt</code> na raiz do domínio orienta quais caminhos podem ser rastreados e indica onde está o índice completo de páginas públicas. Já o <code>sitemap.xml</code> lista cada URL canônica com data de modificação (<code>&lt;lastmod&gt;</code>) para acelerar a descoberta de páginas novas e atualizadas.
+                        </p>
+
+<pre><code># robots.txt na raiz pública
+User-agent: *
+Allow: /
+
+Sitemap: https://s2dtech.com.br/sitemap.xml</code></pre>
+
+                        <p>
+                            Um cuidado essencial: <strong>nunca inclua no sitemap URLs que redirecionam (301/308), retornam 404 ou possuem <code>noindex</code></strong>. Cada linha do <code>sitemap.xml</code> deve responder <code>200 OK</code> e coincidir exatamente com a tag <code>canonical</code> da página correspondente.
+                        </p>
+
+                        <h2 id="dados-estruturados">4. HTML semântico e dados estruturados JSON-LD</h2>
+                        <p>
+                            Além de meta tags básicas (<code>&lt;title&gt;</code> único por página e <code>&lt;meta name="description"&gt;</code> fiel ao conteúdo real), a hierarquia semântica — um único <code>&lt;h1&gt;</code> claro, seções com <code>&lt;h2&gt;</code>/<code>&lt;h3&gt;</code>, <code>&lt;header&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;article&gt;</code> e <code>&lt;footer&gt;</code> — ajuda tanto leitores de tela quanto motores de busca a compreender o propósito de cada página.
+                        </p>
+                        <p>
+                            Complementar o HTML com blocos <code>application/ld+json</code> (<code>Organization</code>, <code>WebSite</code>, <code>SoftwareApplication</code> para produtos como o <a href="/produtos">KartGrid</a> e <code>TechArticle</code> para publicações técnicas) fornece metadados inequívocos sobre autoria, data de publicação e relacionamento entre domínio principal e produtos.
+                        </p>
+
+                        <h2 id="cache-headers">5. Cabeçalhos HTTP, fontes e estabilidade visual</h2>
+                        <p>
+                            Pequenos ajustes na camada de entrega trazem ganhos imediatos sem alterar uma linha de lógica da aplicação:
+                        </p>
+                        <ul>
+                            <li><strong>Fontes com <code>display=swap</code> e <code>preconnect</code>:</strong> evita texto invisível (FOIT) enquanto a fonte externa carrega.</li>
+                            <li><strong>Content-Type explícito para arquivos de raiz:</strong> garantir <code>text/plain; charset=utf-8</code> em <code>/ads.txt</code> e <code>/robots.txt</code> e <code>application/xml; charset=utf-8</code> em <code>/sitemap.xml</code>.</li>
+                            <li><strong>Política de cache consciente:</strong> arquivos de controle como <code>ads.txt</code> e <code>sitemap.xml</code> não devem usar cache imutável de 1 ano; janelas curtas (como <code>max-age=3600</code>) equilibram desempenho na CDN com atualização rápida para crawlers.</li>
+                            <li><strong>Navegação real entre páginas:</strong> links internos claros no menu principal e no rodapé asseguram que nenhuma página relevante fique "órfã" a mais de dois cliques da página inicial.</li>
+                        </ul>
+
+                        <div class="callout-box">
+                            <strong>Qualidade editorial e arquitetura andam juntas:</strong>
+                            SEO técnico abre a porta para os rastreadores entenderem seu site com precisão, mas o que sustenta posicionamento orgânico e aprovação em programas exigentes de monetização é conteúdo original, autêntico, bem organizado e genuinamente útil para pessoas reais.
+                        </div>
+
+                        <h2 id="resumo">6. Checklist rápido de auditoria antes do deploy</h2>
+                        <ul>
+                            <li>Todas as páginas têm <code>&lt;title&gt;</code>, <code>meta description</code> e <code>canonical</code> únicos?</li>
+                            <li><code>/robots.txt</code>, <code>/sitemap.xml</code> e <code>/ads.txt</code> respondem <code>200 OK</code> na raiz pública?</li>
+                            <li>Páginas institucionais obrigatórias (Sobre, Contato, Política de Privacidade e Termos de Uso) estão acessíveis a partir de qualquer tela?</li>
+                            <li>As páginas abrem confortavelmente em telas de 360px a 1440px sem rolagem horizontal?</li>
+                        </ul>
+                        <p>
+                            Se quiser auditar a performance e a estrutura técnica do seu site ou produto web, fale com a <a href="/contato">S2D Tech</a>.
+                        </p>
+                    </article>
+
+                    <aside class="article-sidebar">
+                        <div class="sidebar-card">
+                            <h3>Neste artigo</h3>
+                            <ul class="toc-list">
+                                <li><a href="#core-web-vitals">1. Os três pilares dos Core Web Vitals</a></li>
+                                <li><a href="#arquitetura-urls">2. URLs limpas e canônicas</a></li>
+                                <li><a href="#robots-sitemap">3. robots.txt e sitemap.xml</a></li>
+                                <li><a href="#dados-estruturados">4. HTML semântico e JSON-LD</a></li>
+                                <li><a href="#cache-headers">5. Cabeçalhos HTTP e fontes</a></li>
+                                <li><a href="#resumo">6. Checklist de auditoria</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="sidebar-card">
+                            <h3>Leia também</h3>
+                            <ul class="toc-list">
+                                <li><a href="/artigos/arquitetura-tempo-real-kartgrid">Arquitetura de Tempo Real: Lições do KartGrid</a></li>
+                                <li><a href="/artigos/devops-cicd-equipes-enxutas">DevOps Pragmático e CI/CD para Equipes Enxutas</a></li>
+                                <li><a href="/artigos/arquitetura-saas-multitenant-postgresql">Arquitetura SaaS Multi-Tenant com PostgreSQL</a></li>
+                            </ul>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="/" class="brand-logo">
+                        <img src="/img/s2dTech_cropped.png" alt="Logo S2D Tech">
+                    </a>
+                    <p>Engenharia de software sob medida, DevOps e produtos digitais desenvolvidos em Curitiba/PR.</p>
+                </div>
+
+                <div>
+                    <h4 class="footer-heading">Institucional</h4>
+                    <ul class="footer-links">
+                        <li><a href="/">Início</a></li>
+                        <li><a href="/sobre">Sobre a S2D Tech</a></li>
+                        <li><a href="/produtos">Produtos & Projetos</a></li>
+                        <li><a href="/artigos">Artigos Técnicos</a></li>
+                        <li><a href="/contato">Contato</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer-heading">Ecossistema KartGrid</h4>
+                    <ul class="footer-links">
+                        <li><a href="https://kartgrid.s2dtech.com.br/welcome" target="_blank" rel="noopener noreferrer">KartGrid — Apresentação</a></li>
+                        <li><a href="https://kartgrid.s2dtech.com.br/guides" target="_blank" rel="noopener noreferrer">Guias & Manuais de Kart</a></li>
+                        <li><a href="https://kartgrid.s2dtech.com.br/tools/enduro" target="_blank" rel="noopener noreferrer">Ferramenta de Enduro</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer-heading">Atendimento & Legal</h4>
+                    <ul class="footer-links">
+                        <li><a href="https://wa.me/5541997289086" target="_blank" rel="noopener noreferrer">WhatsApp: +55 41 99728-9086</a></li>
+                        <li>Curitiba, Paraná, Brasil</li>
+                        <li><a href="/privacidade">Política de Privacidade</a></li>
+                        <li><a href="/termos">Termos de Uso</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 S2D Tech. Todos os direitos reservados.</p>
+                <div class="footer-bottom-links">
+                    <a href="/privacidade">Política de Privacidade</a>
+                    <a href="/termos">Termos de Uso</a>
+                    <a href="/sitemap.xml">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/js/main.js"></script>
+</body>
+
+</html>

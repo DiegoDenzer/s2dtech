@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8">
+    <title>Artigos Técnicos — Engenharia de Software, DevOps & Arquitetura | S2D Tech</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="google-adsense-account" content="ca-pub-5317267623534774" />
+
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Artigos técnicos originais da S2D Tech sobre arquitetura de software, DevOps, CI/CD, PostgreSQL multi-tenant, Core Web Vitals, SEO técnico e lições de engenharia do KartGrid.">
+    <meta name="author" content="S2D Tech">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://s2dtech.com.br/artigos">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:site_name" content="S2D Tech">
+    <meta property="og:title" content="Artigos Técnicos de Engenharia — S2D Tech">
+    <meta property="og:description" content="Guias práticos e estudos de arquitetura publicados pela equipe de engenharia da S2D Tech em Curitiba/PR.">
+    <meta property="og:url" content="https://s2dtech.com.br/artigos">
+    <meta property="og:image" content="https://s2dtech.com.br/img/about.jpg">
+
+    <!-- Favicon & Fonts -->
+    <link href="/img/favs2d.png" rel="icon" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="/css/style.css" rel="stylesheet">
+
+    <!-- Google AdSense -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5317267623534774"
+     crossorigin="anonymous"></script>
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Blog",
+      "name": "Artigos Técnicos S2D Tech",
+      "url": "https://s2dtech.com.br/artigos",
+      "description": "Publicações técnicas originais sobre engenharia de software, DevOps, cloud, SEO técnico e desenvolvimento de produtos digitais como o KartGrid.",
+      "publisher": {
+        "@type": "Organization",
+        "name": "S2D Tech",
+        "url": "https://s2dtech.com.br/"
+      }
+    }
+    </script>
+</head>
+
+<body>
+    <div class="cursor-spotlight" id="cursorSpotlight"></div>
+
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container header-container">
+            <a href="/" class="brand-logo" title="S2D Tech — Página Inicial">
+                <img src="/img/s2dTech_cropped.png" alt="Logo S2D Tech">
+            </a>
+
+            <nav class="nav-menu" id="primaryNav" aria-label="Navegação principal">
+                <a href="/" class="nav-link">Início</a>
+                <a href="/produtos" class="nav-link">Produtos</a>
+                <a href="/artigos" class="nav-link active">Artigos</a>
+                <a href="/sobre" class="nav-link">Sobre</a>
+                <a href="/contato" class="nav-link">Contato</a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="/contato" class="btn btn-primary" style="padding: 9px 18px; font-size: 0.875rem;">Falar no WhatsApp</a>
+                <button class="mobile-toggle" id="mobileMenuToggle" aria-label="Abrir menu de navegação" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="hero-glow-1"></div>
+            <div class="container">
+                <nav class="breadcrumb" aria-label="Breadcrumb">
+                    <a href="/">Início</a>
+                    <span class="breadcrumb-sep">/</span>
+                    <span>Artigos Técnicos</span>
+                </nav>
+                <div class="section-badge"><i class="fa-solid fa-book-open"></i> Caderno de Engenharia</div>
+                <h1 class="page-title gradient-text">Artigos Técnicos e Decisões Reais de Arquitetura</h1>
+                <p class="page-lead">
+                    Estudos práticos escritos pela equipe da S2D Tech em Curitiba/PR sobre arquitetura de produtos digitais, DevOps enxuto, bancos de dados relacionais e performance web.
+                </p>
+            </div>
+        </section>
+
+        <section class="section-compact">
+            <div class="container">
+                <div class="articles-grid" style="margin-top: 0;">
+                    <article class="article-card">
+                        <div>
+                            <div class="article-card-meta">
+                                <span class="article-category">Produto & Arquitetura</span>
+                                <span><i class="fa-regular fa-clock"></i> 8 min de leitura</span>
+                                <span>Dezembro de 2026</span>
+                            </div>
+                            <h2 class="article-card-title">
+                                <a href="/artigos/arquitetura-tempo-real-kartgrid">Arquitetura de Ferramentas de Estratégia e Cronometragem em Tempo Real: Lições do KartGrid</a>
+                            </h2>
+                            <p class="article-card-excerpt">
+                                Como modelamos restrições de provas de enduro (tempo mínimo de box, janelas de troca e duração de stints), garantimos cálculos determinísticos no navegador e projetamos interfaces legíveis sob pressão à beira da pista.
+                            </p>
+                        </div>
+                        <div class="article-card-footer">
+                            <span style="color: var(--text-subtle);">Por Engenharia S2D Tech</span>
+                            <a href="/artigos/arquitetura-tempo-real-kartgrid" class="read-more-link">
+                                Ler artigo completo <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="article-card">
+                        <div>
+                            <div class="article-card-meta">
+                                <span class="article-category">DevOps & CI/CD</span>
+                                <span><i class="fa-regular fa-clock"></i> 7 min de leitura</span>
+                                <span>Dezembro de 2026</span>
+                            </div>
+                            <h2 class="article-card-title">
+                                <a href="/artigos/devops-cicd-equipes-enxutas">DevOps Pragmático e CI/CD para Equipes Enxutas: Do Commit à Produção Sem Atrito</a>
+                            </h2>
+                            <p class="article-card-excerpt">
+                                Um roteiro concreto para estruturar validação automática em pull requests, previews por branch, builds imutáveis, estratégia de rollback e observabilidade útil sem transformar uma equipe pequena em burocracia.
+                            </p>
+                        </div>
+                        <div class="article-card-footer">
+                            <span style="color: var(--text-subtle);">Por Engenharia S2D Tech</span>
+                            <a href="/artigos/devops-cicd-equipes-enxutas" class="read-more-link">
+                                Ler artigo completo <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="article-card">
+                        <div>
+                            <div class="article-card-meta">
+                                <span class="article-category">Performance & SEO</span>
+                                <span><i class="fa-regular fa-clock"></i> 7 min de leitura</span>
+                                <span>Dezembro de 2026</span>
+                            </div>
+                            <h2 class="article-card-title">
+                                <a href="/artigos/seo-tecnico-core-web-vitals">Performance Web, Core Web Vitals e SEO Técnico na Prática</a>
+                            </h2>
+                            <p class="article-card-excerpt">
+                                Diagnóstico e correção de LCP, INP e CLS, configuração de URLs limpas e tags canônicas, dados estruturados JSON-LD, cabeçalhos de cache HTTP e organização de sitemap.xml e robots.txt para indexação saudável.
+                            </p>
+                        </div>
+                        <div class="article-card-footer">
+                            <span style="color: var(--text-subtle);">Por Engenharia S2D Tech</span>
+                            <a href="/artigos/seo-tecnico-core-web-vitals" class="read-more-link">
+                                Ler artigo completo <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="article-card">
+                        <div>
+                            <div class="article-card-meta">
+                                <span class="article-category">Backend & Dados</span>
+                                <span><i class="fa-regular fa-clock"></i> 8 min de leitura</span>
+                                <span>Dezembro de 2026</span>
+                            </div>
+                            <h2 class="article-card-title">
+                                <a href="/artigos/arquitetura-saas-multitenant-postgresql">Arquitetura SaaS Multi-Tenant com PostgreSQL: Isolamento, RLS e Escalabilidade</a>
+                            </h2>
+                            <p class="article-card-excerpt">
+                                Comparativo objetivo entre modelos de isolamento de tenants, implementação prática de Row-Level Security (RLS) no PostgreSQL, estratégia de índices compostos e práticas essenciais de backup e LGPD.
+                            </p>
+                        </div>
+                        <div class="article-card-footer">
+                            <span style="color: var(--text-subtle);">Por Engenharia S2D Tech</span>
+                            <a href="/artigos/arquitetura-saas-multitenant-postgresql" class="read-more-link">
+                                Ler artigo completo <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Editorial Cross-Link to KartGrid Guides -->
+                <div class="kartgrid-showcase" style="margin-top: 56px; padding: 36px;">
+                    <div class="kartgrid-grid" style="align-items: center;">
+                        <div>
+                            <div class="kartgrid-eyebrow"><i class="fa-solid fa-flag-checkered"></i> Conteúdo Especializado em Kartismo</div>
+                            <h2 class="kartgrid-title" style="font-size: 1.75rem;">Procurando guias técnicos de pilotagem, campeonatos e enduro?</h2>
+                            <p class="kartgrid-lead" style="margin-bottom: 0;">
+                                Além dos artigos de engenharia publicados aqui no domínio principal, mantemos uma biblioteca editorial dedicada exclusivamente ao kart amador e rental dentro do <strong>KartGrid</strong>.
+                            </p>
+                        </div>
+                        <div class="kartgrid-links-stack">
+                            <a href="https://kartgrid.s2dtech.com.br/guides" target="_blank" rel="noopener noreferrer" class="kartgrid-link-card">
+                                <div>
+                                    <h3><i class="fa-solid fa-book" style="color: #38BDF8;"></i> Explorar KartGrid Guides</h3>
+                                    <p>Guias práticos para pilotos e organizadores em kartgrid.s2dtech.com.br/guides</p>
+                                </div>
+                                <i class="fa-solid fa-arrow-up-right-from-square external-arrow"></i>
+                            </a>
+                            <a href="https://kartgrid.s2dtech.com.br/tools/enduro" target="_blank" rel="noopener noreferrer" class="kartgrid-link-card">
+                                <div>
+                                    <h3><i class="fa-solid fa-stopwatch" style="color: #34D399;"></i> Abrir Ferramenta de Enduro</h3>
+                                    <p>Simule stints e paradas de box em kartgrid.s2dtech.com.br/tools/enduro</p>
+                                </div>
+                                <i class="fa-solid fa-arrow-up-right-from-square external-arrow"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="/" class="brand-logo">
+                        <img src="/img/s2dTech_cropped.png" alt="Logo S2D Tech">
+                    </a>
+                    <p>Engenharia de software sob medida, DevOps e produtos digitais desenvolvidos em Curitiba/PR.</p>
+                </div>
+
+                <div>
+                    <h4 class="footer-heading">Institucional</h4>
+                    <ul class="footer-links">
+                        <li><a href="/">Início</a></li>
+                        <li><a href="/sobre">Sobre a S2D Tech</a></li>
+                        <li><a href="/produtos">Produtos & Projetos</a></li>
+                        <li><a href="/artigos">Artigos Técnicos</a></li>
+                        <li><a href="/contato">Contato</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer-heading">Ecossistema KartGrid</h4>
+                    <ul class="footer-links">
+                        <li><a href="https://kartgrid.s2dtech.com.br/welcome" target="_blank" rel="noopener noreferrer">KartGrid — Apresentação</a></li>
+                        <li><a href="https://kartgrid.s2dtech.com.br/guides" target="_blank" rel="noopener noreferrer">Guias & Manuais de Kart</a></li>
+                        <li><a href="https://kartgrid.s2dtech.com.br/tools/enduro" target="_blank" rel="noopener noreferrer">Ferramenta de Enduro</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer-heading">Atendimento & Legal</h4>
+                    <ul class="footer-links">
+                        <li><a href="https://wa.me/5541997289086" target="_blank" rel="noopener noreferrer">WhatsApp: +55 41 99728-9086</a></li>
+                        <li>Curitiba, Paraná, Brasil</li>
+                        <li><a href="/privacidade">Política de Privacidade</a></li>
+                        <li><a href="/termos">Termos de Uso</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 S2D Tech. Todos os direitos reservados.</p>
+                <div class="footer-bottom-links">
+                    <a href="/privacidade">Política de Privacidade</a>
+                    <a href="/termos">Termos de Uso</a>
+                    <a href="/sitemap.xml">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/js/main.js"></script>
+</body>
+
+</html>
